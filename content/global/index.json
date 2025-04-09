@@ -1,0 +1,42 @@
+{
+  "header": {
+    "icon": {
+      "color": "orange",
+      "style": "float"
+    },
+    "name": "[[alloc] init]",
+    "color": "default",
+    "nav": [
+      {
+        "href": "/",
+        "label": "HOME"
+      },
+      {
+        "href": "posts",
+        "label": "RESOURCES"
+      },
+      {
+        "href": "https://allocinit.notion.site/Careers-19136974087f802392fbedbfd1ebca2b?pvs=4",
+        "label": "CAREERS"
+      }
+    ],
+    "social": {
+      "twitter": "https://twitter.com/alloc_init_",
+      "linkedin": "https://www.linkedin.com/company/alloc-init/"
+    }
+  },
+  "footer": {
+    "color": "default",
+    "social": {
+      "facebook": "",
+      "twitter": "https://twitter.com/alloc_init_",
+      "instagram": "",
+      "github": "https://github.com/alloc-init"
+    }
+  },
+  "theme": {
+    "color": "white",
+    "font": "sans",
+    "darkMode": "dark"
+  }
+}

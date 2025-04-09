@@ -1,0 +1,77 @@
+query pageQuery {
+    ...LayoutQueryFragment
+    postConnection {
+        edges {
+            node {
+                id
+                date
+                title
+                subtitle
+                type
+                excerpt
+                author {
+                    ... on Author {
+                        ...AuthorParts
+                    }
+                }
+                _sys {
+                    filename
+                }
+            }
+        }
+    }
+    researchConnection {
+        edges {
+            node {
+                id
+                date
+                title
+                subtitle
+                type
+                excerpt
+                author {
+                    ... on Author {
+                        ...AuthorParts
+                    }
+                }
+                filename
+                _sys {
+                    filename
+                }
+            }
+        }
+    }
+}
+
+query contentQuery($relativePath: String!) {
+    ...LayoutQueryFragment
+    page(relativePath: $relativePath) {
+        ...PageParts
+    }
+}
+
+query blogPostQuery($relativePath: String!) {
+    ...LayoutQueryFragment
+    post(relativePath: $relativePath) {
+        ...PostParts
+        author {
+            ... on Author {
+                name
+                avatar
+            }
+        }
+    }
+}
+
+query paperQuery($relativePath: String!) {
+    ...LayoutQueryFragment
+    research(relativePath: $relativePath) {
+        ...ResearchParts
+        author {
+            ... on Author {
+                name
+                avatar
+            }
+        }
+    }
+}
